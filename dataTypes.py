@@ -47,6 +47,52 @@ print(type(a))
 print(type(b))
 print(type(c))
 
+# FLOT DATATYPE IN PYTHON 
+
+# Float means number with decimals
+
+x = 3.14
+y = -2.5
+z = 0.0
+
+print(x, y, z)
+
+# tocheck data types 
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+#Type conversion (casting) with float
+
+#int --> float
+
+num_int = 5
+num_float = float(num_int)
+print(num_int)
+
+
+
+
+# BUILT-IN FUNCTIONS AND USEFULL THINGS IN FLOAT
+
+# type() - to check datatype
+val = 4.75
+print(type(val))
+
+# float() - to convert other typs to float
+
+print(float(7))
+print(float(2.7))
+
+# round() - to round float values
+
+pi = 3.14159265
+
+print(round(pi))
+print(round(pi, 2)) #int with 2 decimals
+print(round(pi, 3)) #int with 3 decimals
+
 # Basic Arathematic operators
 
 a = 10
